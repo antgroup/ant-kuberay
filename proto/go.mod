@@ -1,6 +1,6 @@
 module github.com/ray-project/kuberay/proto
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.20.0
@@ -10,8 +10,8 @@ require (
 )
 
 require (
-	golang.org/x/net v0.26.0 // indirect
-	golang.org/x/sys v0.21.0 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240624140628-dc46fd24d27d // indirect
 )
